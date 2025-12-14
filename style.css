@@ -16,9 +16,10 @@ input {
 }
 button {
     color: white;
-    padding: 0.50rem 4rem 0.50rem 4rem;
+    font-size: large;
+    padding: 0.40rem 4rem 0.40rem 4rem;
     background-color: rgb(113, 113, 202);
     margin-left: 0.40rem;
     border-radius: 0.25rem;
-    border: 2px solid rgb(68, 68, 107);
+    border: 2px solid rgb(138, 138, 206);
 }
