@@ -1,0 +1,24 @@
+h1 {
+    margin-top: 3rem;
+    color: rgb(43, 43, 43);
+    text-align: center;
+}
+.inp-container{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+}
+input {
+    padding: 0.50rem;
+    width: 80vh;
+    border-radius: 0.25rem;
+    border: 2px solid rgb(163, 163, 234);
+}
+button {
+    color: white;
+    padding: 0.50rem 4rem 0.50rem 4rem;
+    background-color: rgb(113, 113, 202);
+    margin-left: 0.40rem;
+    border-radius: 0.25rem;
+    border: 2px solid rgb(68, 68, 107);
+}
