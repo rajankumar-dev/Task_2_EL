@@ -23,3 +23,25 @@ button {
     border-radius: 0.25rem;
     border: 2px solid rgb(138, 138, 206);
 }
+ul li {
+    background-color:rgb(186, 186, 224) ;
+    color: white;
+    font-size: x-large;
+    padding: 0.50rem;
+    width: 80vh;
+    border-radius: 0.25rem;
+    border: 2px solid rgb(163, 163, 234);
+    position:relative;
+}
+
+ul li span {
+    position: absolute;
+    right: -545;
+    top: 5px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: rgb(113, 113, 202);
+    line-height: 40px;
+    text-align: center;
+}
